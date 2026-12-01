@@ -24,7 +24,7 @@ LABELS = {
     "temperature": "Temperature (°C)",
 }
 
-st.set_page_config(page_title="Ice Cream Dashboard!!!", page_icon="🍦", layout="wide")
+st.set_page_config(page_title="Ice Cream Dashboard", page_icon="🍦", layout="wide")
 
 
 # ---------- Load the data (cached, so it only happens once) ----------
@@ -56,7 +56,7 @@ filtered = sales[
 ]
 
 # ---------- Title ----------
-st.title("🍦 Ice Cream Sales Dashboard")
+st.title("🍦 Ice Cream Sales Dashboard!!!")
 st.caption("Artificial data for three shops in 2025. The model is pretend too. Deployed by Tatiana")
 
 if filtered.empty:
