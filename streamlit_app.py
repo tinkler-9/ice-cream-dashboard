@@ -24,7 +24,7 @@ LABELS = {
     "temperature": "Temperature (°C)",
 }
 
-st.set_page_config(page_title="Ice Cream Dashboard", page_icon="🍦", layout="wide")
+st.set_page_config(page_title="Ice Cream Dashboard!!!", page_icon="🍦", layout="wide")
 
 
 # ---------- Load the data (cached, so it only happens once) ----------
